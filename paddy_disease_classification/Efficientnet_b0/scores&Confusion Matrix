@@ -1,0 +1,31 @@
+Validation Accuracy: 0.9750240153698367
+                          precision    recall  f1-score   support
+
+   bacterial_leaf_blight       0.95      0.98      0.96        96
+   bacterial_leaf_streak       0.99      0.99      0.99        76
+bacterial_panicle_blight       1.00      1.00      1.00        67
+                   blast       0.97      0.99      0.98       348
+              brown_spot       0.98      0.94      0.96       193
+              dead_heart       1.00      1.00      1.00       288
+            downy_mildew       0.94      0.93      0.93       124
+                   hispa       0.98      0.96      0.97       319
+                  normal       0.97      0.98      0.97       353
+                  tungro       0.96      0.99      0.97       218
+
+                accuracy                           0.98      2082
+               macro avg       0.97      0.97      0.97      2082
+            weighted avg       0.98      0.98      0.97      2082
+
+
+[[ 94   0   0   2   0   0   0   0   0   0]
+ [  1  75   0   0   0   0   0   0   0   0]
+ [  0   0  67   0   0   0   0   0   0   0]
+ [  0   0   0 345   0   0   0   0   0   3]
+ [  0   1   0   1 182   0   2   0   3   4]
+ [  0   0   0   1   0 287   0   0   0   0]
+ [  1   0   0   3   2   0 115   1   2   0]
+ [  3   0   0   3   1   0   1 305   6   0]
+ [  0   0   0   1   0   0   1   4 345   2]
+ [  0   0   0   0   0   0   3   0   0 215]]
+
+ 
